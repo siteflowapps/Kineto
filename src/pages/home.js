@@ -66,12 +66,19 @@ function heroSection() {
 function featuredWork() {
   const projects = [
     {
+      name: 'KAI',
+      category: 'D2C Product Launch',
+      desc: 'End-to-end brand and product design for a consumer electronics startup entering the market.',
+      image: '/images/projects/kai.png',
+      slug: 'kai',
+      wide: true,
+    },
+    {
       name: 'AURA',
       category: 'FMCG Brand Identity & Packaging',
       desc: 'A premium skincare line built from strategy to shelf — positioning, identity, and packaging design.',
       image: '/images/projects/aura.png',
       slug: 'aura',
-      wide: true,
     },
     {
       name: 'VISTA',
@@ -79,13 +86,6 @@ function featuredWork() {
       desc: 'Complete brand identity for a landmark residential development — from naming to sales collateral.',
       image: '/images/projects/vista.png',
       slug: 'vista',
-    },
-    {
-      name: 'KAI',
-      category: 'D2C Product Launch',
-      desc: 'End-to-end brand and product design for a consumer electronics startup entering the market.',
-      image: '/images/projects/kai.png',
-      slug: 'kai',
     },
   ];
 
