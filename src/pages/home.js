@@ -20,11 +20,11 @@ export function renderHome() {
 // ---- 1. Hero ----
 function heroSection() {
   const title = 'KINETO STUDIO';
-  const chars = title.split('').map(char =>
-    char === ' '
-      ? '<span class="hero-title__char" style="width: 0.35em; display: inline-block;">&nbsp;</span>'
-      : `<span class="hero-title__char">${char}</span>`
-  ).join('');
+  const words = title.split(' ');
+  const chars = words.map(word => {
+    const charsHtml = word.split('').map(char => `<span class="hero-title__char">${char}</span>`).join('');
+    return `<span class="hero-title__word" style="white-space: nowrap;">${charsHtml}</span>`;
+  }).join('<span class="hero-title__char" style="width: 0.35em; display: inline-block;">&nbsp;</span>');
 
   return `
     <section class="hero" id="hero-section">
