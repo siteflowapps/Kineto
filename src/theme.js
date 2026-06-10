@@ -5,10 +5,9 @@
 export function initTheme() {
   const toggle = document.getElementById('theme-toggle');
 
-  // Check saved preference or system preference
+  // Check saved preference, otherwise default to light
   const savedTheme = localStorage.getItem('kineto-theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+  const theme = savedTheme || 'light';
 
   document.documentElement.setAttribute('data-theme', theme);
 
